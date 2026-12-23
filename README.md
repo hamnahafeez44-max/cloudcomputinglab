@@ -7,4 +7,4 @@
 \- Cloned it and pushed a file
 
 \- Created a new branch
-
+Project homepage published with GitHub Pages.
